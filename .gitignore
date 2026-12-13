@@ -1,0 +1,17 @@
+# OS junk files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# User-specific editor settings (keep the shared ones)
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+~$*
+
+# Test and tooling output
+TestResults/
+dev/
+
