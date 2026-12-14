@@ -1,6 +1,6 @@
 # Runspace-Functions
 
-Lightweight PowerShell helpers for running script blocks in parallel using runspace pools.
+Lightweight PowerShell helpers for running script blocks in parallel using Runspace Pools.
 
 ## Requirements
 
